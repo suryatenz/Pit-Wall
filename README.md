@@ -197,19 +197,30 @@ Stop-Process -Name node -Force
 
 ---
 
-## Data Source
+## Dataset
 
-Historical F1 data from the [Ergast Motor Racing Developer API](http://ergast.com/mrd/) via Kaggle.  
-Dataset covers every race from 1950 to 2024 across 14 CSV files.
+This project uses the **Formula 1 World Championship (1950–2024)** dataset from Kaggle.
 
----
+**Download:** [kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020](https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020)
 
-## Screenshots
+After downloading, place all 14 CSV files inside `backend/data/`:
 
-> Coming soon
+```
+backend/data/
+├── circuits.csv
+├── constructor_results.csv
+├── constructor_standings.csv
+├── constructors.csv
+├── driver_standings.csv
+├── drivers.csv
+├── lap_times.csv
+├── pit_stops.csv
+├── qualifying.csv
+├── races.csv
+├── results.csv
+├── seasons.csv
+├── sprint_results.csv
+└── status.csv
+```
 
----
-
-## License
-
-MIT
+> **Note:** The CSV files are included in this repository for convenience. They are sourced from the Kaggle dataset above, originally compiled from the [Ergast Motor Racing Developer API](http://ergast.com/mrd/). All data credits go to the original authors. If you encounter any data-related issues or the CSVs are missing, download them directly from the Kaggle link above and place them in `backend/data/`.
